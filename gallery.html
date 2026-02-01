@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Our Memories 💖</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <canvas id="confetti"></canvas>
+  <div class="hearts"></div>
+
+  <div class="container">
+    <div class="card">
+      <div class="galleryHeader">
+        <div>
+          <h1 class="title"><span class="animatedTitle">Let’s recap our memories</span> 💖✨</h1>
+        </div>
+        <div class="btnRow" style="margin:0;">
+          <button class="btnGhost" onclick="location.href='celebration.html'">← Back</button>
+        </div>
+      </div>
+
+      <!-- ✅ Premium collage layout + SMALL video tile with play overlay -->
+      <div class="collage12" aria-label="Memories Collage">
+
+        <div class="cTile c1"><img data-base="R1" data-title="R1" src="assets/photos/R1.jpeg" alt="R1"></div>
+        <div class="cTile c2"><img data-base="R2" data-title="R2" src="assets/photos/R2.jpeg" alt="R2"></div>
+
+        <div class="cTile c3"><img data-base="R3" data-title="R3" src="assets/photos/R3.jpeg" alt="R3"></div>
+        <div class="cTile c4"><img data-base="R4" data-title="R4" src="assets/photos/R4.jpeg" alt="R4"></div>
+        <div class="cTile c5"><img data-base="R5" data-title="R5" src="assets/photos/R5.jpeg" alt="R5"></div>
+
+        <div class="cTile c6"><img data-base="R6" data-title="R6" src="assets/photos/R6.jpeg" alt="R6"></div>
+
+        <div class="cTile c7"><img data-base="R7" data-title="R7" src="assets/photos/R7.jpeg" alt="R7"></div>
+        <div class="cTile c8"><img data-base="R8" data-title="R8" src="assets/photos/R8.jpeg" alt="R8"></div>
+        <div class="cTile c9"><img data-base="R9" data-title="R9" src="assets/photos/R9.jpeg" alt="R9"></div>
+
+        <div class="cTile c10"><img data-base="R10" data-title="R10" src="assets/photos/R10.jpeg" alt="R10"></div>
+        <div class="cTile c11"><img data-base="R11" data-title="R11" src="assets/photos/R11.jpeg" alt="R11"></div>
+
+        <!-- ✅ Small video tile -->
+        <div class="cTile cVideo videoTile" id="videoTile" title="Tap to play">
+          <video id="memoryVideo" controls muted playsinline></video>
+
+          <!-- ✅ Instagram/Reels Play Overlay -->
+          <div class="playOverlay" id="playOverlay">
+            <div class="playCircle">▶</div>
+            <div class="playText">Tap to play</div>
+          </div>
+        </div>
+
+        <div class="cTile c12"><img data-base="R12" data-title="R12" src="assets/photos/R12.jpeg" alt="R12"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="common.js"></script>
+  <script src="celebration.js"></script>
+  <script src="gallery.js"></script>
+</body>
+</html>

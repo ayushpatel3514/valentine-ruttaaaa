@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Yay! 🎉💖</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <canvas id="confetti"></canvas>
+  <div class="hearts"></div>
+
+  <div class="container">
+    <div class="card">
+      <div class="galleryHeader">
+        <div>
+          <h1 class="title"><span class="animatedTitle">She said YES!!!</span> 💖🎉</h1>
+          <p class="subtitle">Now one more thing… let’s relive our best moments together 💞</p>
+        </div>
+        <div class="btnRow" style="margin:0;">
+          <button class="btnGhost" onclick="location.href='proposal.html'">← Back</button>
+          <button class="btnPrimary" onclick="location.href='gallery.html'">Let’s recap our memories →</button>
+        </div>
+      </div>
+
+      </div>
+        <div class="gifCard">
+        </div>
+      </div>
+      </div>
+
+      
+    </div>
+  </div>
+
+  <script src="common.js"></script>
+  <script src="celebration.js"></script>
+
+<script>
+  // Auto-detect RV.mp4 or RV1.mp4
+  document.addEventListener("DOMContentLoaded", () => {
+    const v = document.getElementById("memoryVideo");
+    if (!v) return;
+    const try1 = "assets/videos/RV.mp4";
+    const try2 = "assets/videos/RV1.mp4";
+    fetch(try1, { method: "HEAD" }).then(r => {
+      v.src = r.ok ? try1 : try2;
+    }).catch(() => { v.src = try2; });
+  });
+</script>
+
+  </body>
+</html>
